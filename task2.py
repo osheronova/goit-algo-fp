@@ -15,11 +15,11 @@ def draw_tree(ax, x, y, length, angle, level):
 
 
 def main():
-    level = int(input("Enter recursion level (e.g. 8): ").strip())
+    lvl = int(input("Enter recursion level (e.g. 8): ").strip())
     fig, ax = plt.subplots(figsize=(8, 6))
     ax.set_aspect("equal")
     ax.axis("off")
-    draw_tree(ax, x=0.0, y=0.0, length=1.0, angle=math.radians(90), level=level)
+    draw_tree(ax, x=0.0, y=0.0, length=1.0, angle=math.radians(90), level=lvl)
     plt.show()
 
 
